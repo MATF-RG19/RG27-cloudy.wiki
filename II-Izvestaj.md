@@ -8,5 +8,5 @@
 * Dodati kretanje oblaka, treba dodati i crne oblake.
 * Dodati kretanje topa.
 
-##Trenutni izgled programa:
+Trenutni izgled programa:
 ![](https://github.com/MATF-RG19/RG27-cloudy/blob/master/Screenshots/Screenshot%20from%202019-08-23%2000-02-51.png)
