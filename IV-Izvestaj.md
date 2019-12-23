@@ -9,4 +9,4 @@
 * Obraditi slucaj kad je igrac izgubio.
 
 Trenutni izgled programa:
-https://github.com/MATF-RG19/RG27-cloudy/blob/master/Screenshots/Screenshot%20from%202019-08-23%2022-32-45.png
+![](https://github.com/MATF-RG19/RG27-cloudy/blob/master/Screenshots/Screenshot%20from%202019-08-23%2022-32-45.png)
