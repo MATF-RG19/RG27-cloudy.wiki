@@ -6,4 +6,4 @@
 
 
 Trenutni izgled programa:
-![](https://github.com/MATF-RG19/RG27-cloudy/commit/05054832f4e82e742dbc278f10546f9f5a3114a5)
+![](https://github.com/MATF-RG19/RG27-cloudy/commit/05054832f4e82e742dbc278f10546f9f5a3114a5
