@@ -6,5 +6,9 @@
 * Dodato dugme za reset.
 * Dodat tekst koji predstavlja rezultat.
 
+## Plan za nastavak rada:
+* Dodati fajl sa rezultatima kako bi se mogao cuvati najbolji rezultat.
+* Dodati sive oblake kako bi igrica bila komplikovanija.
+
 Izgled programa:
 ![](https://github.com/MATF-RG19/RG27-cloudy/blob/master/Screenshots/Screenshot%20from%202019-08-24%2018-54-19.png)
